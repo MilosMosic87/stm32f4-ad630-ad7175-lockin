@@ -33,18 +33,6 @@ Optical Sample ──► Photodiode ──► Selectable TIA (310 kΩ / 3 MΩ) �
 
 ---
 
-## Measured System Performance (3 MΩ TIA Gain)
-
-Characterized using a calibrated photographic step-wedge standard across **OD 1.59 to OD 3.08**:
-
-| Parameter | Measured Value |
-| :--- | :--- |
-| **Linearity ($R^2$)** | **`0.999959`** (log-linear response) |
-| **Dynamic Range** | **`88.06 dB`** (`25,278.5`) |
-| **Signal-to-Noise Ratio (SNR)** | **`571.8`** (at OD 3.08) to **`13,886.1`** (at OD 1.59) |
-| **Dark Noise Floor ($R_{\text{noise}}$)** | **`1.03 × 10⁻⁵`** (`LOD = 3.09 × 10⁻⁵` at $3\sigma$) |
-| **Phase Stability ($\bar{\theta} \pm \sigma_\theta$)** | **`3.5746° ± 0.0465°`** |
-| **Optimal Integration Time ($\tau_{\text{opt}}$)** | **`~11 s`** (Allan deviation minimum, $\sigma_R(\tau) \approx 1.4 \times 10^{-6}$) |
 
 ---
 
