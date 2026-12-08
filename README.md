@@ -33,9 +33,6 @@ Optical Sample ──► Photodiode ──► Selectable TIA (310 kΩ / 3 MΩ) �
 
 ---
 
-
----
-
 ## Firmware Architecture (`STM32F401RE`)
 
 Developed in C using **STM32CubeIDE** and the **STM32 HAL** library:
@@ -64,4 +61,3 @@ A standalone Python GUI application for real-time instrument control and data an
 
 ## License
 Provided as-is under the **MIT License**.
-
